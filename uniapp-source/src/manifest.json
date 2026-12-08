@@ -1,0 +1,43 @@
+{
+  "app-plus": {
+    "compilerVersion": 3,
+    "distribute": {
+      "android": {
+        "permissions": []
+      },
+      "ios": {},
+      "sdkConfigs": {}
+    },
+    "modules": {},
+    "nvueStyleCompiler": "uni-app",
+    "splashscreen": {
+      "alwaysShowBeforeRender": true,
+      "autoclose": true,
+      "delay": 0,
+      "waiting": true
+    },
+    "usingComponents": true
+  },
+  "appid": "",
+  "description": "朵朵兔语音社交 App 预览（uni-app Vue3）",
+  "h5": {
+    "router": {
+      "base": "./",
+      "mode": "hash"
+    },
+    "title": "朵朵兔"
+  },
+  "mp-weixin": {
+    "appid": "",
+    "setting": {
+      "urlCheck": false
+    },
+    "usingComponents": true
+  },
+  "name": "朵朵兔",
+  "quickapp": {},
+  "transformPx": false,
+  "versionCode": "100",
+  "versionName": "1.0.0",
+  "vueVersion": "3"
+}

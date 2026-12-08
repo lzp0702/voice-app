@@ -1,0 +1,39 @@
+/* uni-app 内置变量覆盖 + 本项目主题色（与录屏对齐） */
+
+/* 主粉（按钮、选中态、直播标签） */
+$uni-color-primary: #ff5c8a;
+$theme-pink: #ff5c8a;
+$theme-pink-light: #ff6b9d;
+$tag-pink-bg: #ffe4ee;
+
+/* 渐变背景三段色：粉紫 -> 紫 -> 蓝 */
+$bg-pink: #f3c6f1;
+$bg-purple: #cdb4f6;
+$bg-blue: #a8d8ff;
+
+/* 性别胶囊 */
+$gender-female-bg: #ff6b9d;
+$gender-male-bg: #57a8ff;
+
+/* 文字 */
+$text-main: #22263a;
+$text-navy: #232946;
+$text-sub: #6b7086;
+$text-tag: #9a9db0;
+
+/* 卡片 */
+$card-bg: rgba(255, 255, 255, 0.86);
+$card-radius: 32rpx;
+
+/* 行为色 */
+$uni-color-success: #4cd964;
+$uni-color-warning: #f0ad4e;
+$uni-color-error: #ff3b30;
+
+/* 文字尺寸 */
+$uni-font-size-sm: 24rpx;
+$uni-font-size-base: 28rpx;
+$uni-font-size-lg: 34rpx;
+
+/* 边框 */
+$uni-border-color: rgba(255, 255, 255, 0.6);

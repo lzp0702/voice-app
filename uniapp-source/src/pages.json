@@ -1,0 +1,151 @@
+{
+  "easycom": {
+    "autoscan": true,
+    "custom": {}
+  },
+  "globalStyle": {
+    "backgroundColor": "#e9d4fb",
+    "navigationBarBackgroundColor": "#f3c6f1",
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "朵朵兔"
+  },
+  "pages": [
+    {
+      "path": "pages/splash/splash",
+      "style": {
+        "navigationBarTitleText": "朵朵兔",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "推荐",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/entertainment/entertainment",
+      "style": {
+        "navigationBarTitleText": "娱乐",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/message/message",
+      "style": {
+        "navigationBarTitleText": "消息",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/my/my",
+      "style": {
+        "navigationBarTitleText": "我",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/room/room",
+      "style": {
+        "navigationBarTitleText": "直播间",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/chat/chat",
+      "style": {
+        "navigationBarTitleText": "私聊",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/notice/notice",
+      "style": {
+        "navigationBarTitleText": "系统通知",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/detail/detail",
+      "style": {
+        "navigationBarTitleText": "详情",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/profile/profile",
+      "style": {
+        "navigationBarTitleText": "个人主页",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/rank/rank",
+      "style": {
+        "navigationBarTitleText": "榜单",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/secretary/secretary",
+      "style": {
+        "navigationBarTitleText": "朵朵兔小秘书",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/search/search",
+      "style": {
+        "navigationBarTitleText": "搜索",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/noble/noble",
+      "style": {
+        "navigationBarTitleText": "贵族特权",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/dress/dress",
+      "style": {
+        "navigationBarTitleText": "我的装扮",
+        "navigationStyle": "custom"
+      }
+    }
+  ],
+  "tabBar": {
+    "backgroundColor": "#ffffff",
+    "borderStyle": "white",
+    "color": "#8a8fa3",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "首页",
+        "iconPath": "static/tabbar/home.png",
+        "selectedIconPath": "static/tabbar/home-active.png"
+      },
+      {
+        "pagePath": "pages/entertainment/entertainment",
+        "text": "娱乐",
+        "iconPath": "static/tabbar/fun.png",
+        "selectedIconPath": "static/tabbar/fun-active.png"
+      },
+      {
+        "pagePath": "pages/message/message",
+        "text": "消息",
+        "iconPath": "static/tabbar/msg.png",
+        "selectedIconPath": "static/tabbar/msg-active.png"
+      },
+      {
+        "pagePath": "pages/my/my",
+        "text": "我",
+        "iconPath": "static/tabbar/my.png",
+        "selectedIconPath": "static/tabbar/my-active.png"
+      }
+    ],
+    "selectedColor": "#ff5c8a"
+  }
+}
